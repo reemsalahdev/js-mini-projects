@@ -4,8 +4,8 @@ Three small projects built with **vanilla JavaScript, HTML and CSS** while pract
 
 | Project | What it does |
 |---|---|
-| `blackjack/` | A Blackjack card game: draw cards, sum, win / lose logic |
-| `chroomExtention/` | A Chrome extension that saves links (leads) with local storage |
-| `subway_passenger_coounter/` | A passenger counter app with increment / save / reset |
+| `blackjack/` | A Blackjack card game: player chips, draw cards, running sum, win / lose messages |
+| `chroomExtention/` | A notes extension: write a note, save it in localStorage, and list saved notes |
+| `subway_passenger_coounter/` | A passenger counter: increment, then save each count to a history line |
 
 Open each folder's `index.html` in a browser.
